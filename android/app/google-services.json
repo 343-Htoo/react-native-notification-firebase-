@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883462885678",
+    "project_id": "mytrain-44195",
+    "storage_bucket": "mytrain-44195.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883462885678:android:c1c2d553cc1c4364e56abf",
+        "android_client_info": {
+          "package_name": "com.mytrain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh6-6irqEa6V2lWYTNUYF9ecmVqzevw_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
